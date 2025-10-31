@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		646D927A2EAFB94200E296DA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92702EAFB94200E296DA /* AppDelegate.swift */; };
+		646D927B2EAFB94200E296DA /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92772EAFB94200E296DA /* SceneDelegate.swift */; };
+		646D927C2EAFB94200E296DA /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92782EAFB94200E296DA /* ViewController.swift */; };
+		646D927D2EAFB94200E296DA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 646D92712EAFB94200E296DA /* Assets.xcassets */; };
+		646D927F2EAFB94200E296DA /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 646D92742EAFB94200E296DA /* LaunchScreen.storyboard */; };
+		646D92802EAFB94200E296DA /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 646D92762EAFB94200E296DA /* Main.storyboard */; };
+		646D92842EAFBD2200E296DA /* ColorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92832EAFBD2200E296DA /* ColorExtension.swift */; };
+		646D92862EAFBD3600E296DA /* FlashlightViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92852EAFBD3600E296DA /* FlashlightViewModel.swift */; };
+		646D92882EAFBD5100E296DA /* FlashlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92872EAFBD5100E296DA /* FlashlightView.swift */; };
+		646D928A2EAFBD5F00E296DA /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92892EAFBD5F00E296DA /* MainView.swift */; };
+		646D928C2EAFBDFC00E296DA /* FlashlightManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D928B2EAFBDFC00E296DA /* FlashlightManager.swift */; };
+		646D928E2EAFBE1F00E296DA /* ModesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D928D2EAFBE1F00E296DA /* ModesViewModel.swift */; };
+		646D92902EAFBE2C00E296DA /* ScreenLightViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D928F2EAFBE2C00E296DA /* ScreenLightViewModel.swift */; };
+		646D92922EAFBE5200E296DA /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92912EAFBE5200E296DA /* SettingsViewModel.swift */; };
+		646D92942EAFBFB600E296DA /* ScreenLightModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92932EAFBFB600E296DA /* ScreenLightModels.swift */; };
+		646D92962EAFBFD500E296DA /* AtmosphereView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92952EAFBFD500E296DA /* AtmosphereView.swift */; };
+		646D92982EAFBFE000E296DA /* ScreenLightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92972EAFBFE000E296DA /* ScreenLightView.swift */; };
+		646D929A2EAFC08400E296DA /* MorseCodeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92992EAFC08400E296DA /* MorseCodeViewModel.swift */; };
+		646D929C2EAFC08F00E296DA /* MorseCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D929B2EAFC08F00E296DA /* MorseCodeView.swift */; };
+		646D929E2EAFC09E00E296DA /* ModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D929D2EAFC09E00E296DA /* ModesView.swift */; };
+		646D92A02EAFC1F100E296DA /* AudioAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D929F2EAFC1F100E296DA /* AudioAnalyzer.swift */; };
+		646D92A22EAFC1FD00E296DA /* MusicSyncViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92A12EAFC1FD00E296DA /* MusicSyncViewModel.swift */; };
+		646D92A42EAFC20800E296DA /* MusicSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92A32EAFC20800E296DA /* MusicSyncView.swift */; };
+		646D92A62EAFC39B00E296DA /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92A52EAFC39B00E296DA /* SettingsManager.swift */; };
+		646D92A82EAFC3C300E296DA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92A72EAFC3C300E296DA /* SettingsView.swift */; };
+		646D92AA2EAFC6D600E296DA /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92A92EAFC6D600E296DA /* HapticManager.swift */; };
+		646D92AC2EAFC89700E296DA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92AB2EAFC89700E296DA /* RootView.swift */; };
+		646D92AE2EAFC8AE00E296DA /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646D92AD2EAFC8AE00E296DA /* Onboarding.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		646D92582EAFB93700E296DA /* PulseFlash.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PulseFlash.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		646D92702EAFB94200E296DA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		646D92712EAFB94200E296DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		646D92722EAFB94200E296DA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		646D92732EAFB94200E296DA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		646D92752EAFB94200E296DA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		646D92772EAFB94200E296DA /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		646D92782EAFB94200E296DA /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		646D92832EAFBD2200E296DA /* ColorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtension.swift; sourceTree = "<group>"; };
+		646D92852EAFBD3600E296DA /* FlashlightViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashlightViewModel.swift; sourceTree = "<group>"; };
+		646D92872EAFBD5100E296DA /* FlashlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashlightView.swift; sourceTree = "<group>"; };
+		646D92892EAFBD5F00E296DA /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		646D928B2EAFBDFC00E296DA /* FlashlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashlightManager.swift; sourceTree = "<group>"; };
+		646D928D2EAFBE1F00E296DA /* ModesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModesViewModel.swift; sourceTree = "<group>"; };
+		646D928F2EAFBE2C00E296DA /* ScreenLightViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLightViewModel.swift; sourceTree = "<group>"; };
+		646D92912EAFBE5200E296DA /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		646D92932EAFBFB600E296DA /* ScreenLightModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLightModels.swift; sourceTree = "<group>"; };
+		646D92952EAFBFD500E296DA /* AtmosphereView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtmosphereView.swift; sourceTree = "<group>"; };
+		646D92972EAFBFE000E296DA /* ScreenLightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLightView.swift; sourceTree = "<group>"; };
+		646D92992EAFC08400E296DA /* MorseCodeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseCodeViewModel.swift; sourceTree = "<group>"; };
+		646D929B2EAFC08F00E296DA /* MorseCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseCodeView.swift; sourceTree = "<group>"; };
+		646D929D2EAFC09E00E296DA /* ModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModesView.swift; sourceTree = "<group>"; };
+		646D929F2EAFC1F100E296DA /* AudioAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAnalyzer.swift; sourceTree = "<group>"; };
+		646D92A12EAFC1FD00E296DA /* MusicSyncViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSyncViewModel.swift; sourceTree = "<group>"; };
+		646D92A32EAFC20800E296DA /* MusicSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSyncView.swift; sourceTree = "<group>"; };
+		646D92A52EAFC39B00E296DA /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		646D92A72EAFC3C300E296DA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		646D92A92EAFC6D600E296DA /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		646D92AB2EAFC89700E296DA /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		646D92AD2EAFC8AE00E296DA /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		646D92552EAFB93700E296DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		646D924F2EAFB93700E296DA = {
+			isa = PBXGroup;
+			children = (
+				646D92792EAFB94200E296DA /* PulseFlash */,
+				646D92592EAFB93700E296DA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		646D92592EAFB93700E296DA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				646D92582EAFB93700E296DA /* PulseFlash.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		646D92792EAFB94200E296DA /* PulseFlash */ = {
+			isa = PBXGroup;
+			children = (
+				646D92822EAFB95300E296DA /* Main */,
+				646D92812EAFB94500E296DA /* Delegate */,
+				646D92712EAFB94200E296DA /* Assets.xcassets */,
+				646D92722EAFB94200E296DA /* Info.plist */,
+				646D92742EAFB94200E296DA /* LaunchScreen.storyboard */,
+				646D92762EAFB94200E296DA /* Main.storyboard */,
+			);
+			path = PulseFlash;
+			sourceTree = "<group>";
+		};
+		646D92812EAFB94500E296DA /* Delegate */ = {
+			isa = PBXGroup;
+			children = (
+				646D92702EAFB94200E296DA /* AppDelegate.swift */,
+				646D92772EAFB94200E296DA /* SceneDelegate.swift */,
+				646D92782EAFB94200E296DA /* ViewController.swift */,
+			);
+			path = Delegate;
+			sourceTree = "<group>";
+		};
+		646D92822EAFB95300E296DA /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				646D92832EAFBD2200E296DA /* ColorExtension.swift */,
+				646D928B2EAFBDFC00E296DA /* FlashlightManager.swift */,
+				646D92852EAFBD3600E296DA /* FlashlightViewModel.swift */,
+				646D92872EAFBD5100E296DA /* FlashlightView.swift */,
+				646D92892EAFBD5F00E296DA /* MainView.swift */,
+				646D928D2EAFBE1F00E296DA /* ModesViewModel.swift */,
+				646D92992EAFC08400E296DA /* MorseCodeViewModel.swift */,
+				646D929B2EAFC08F00E296DA /* MorseCodeView.swift */,
+				646D929D2EAFC09E00E296DA /* ModesView.swift */,
+				646D928F2EAFBE2C00E296DA /* ScreenLightViewModel.swift */,
+				646D92952EAFBFD500E296DA /* AtmosphereView.swift */,
+				646D92972EAFBFE000E296DA /* ScreenLightView.swift */,
+				646D92912EAFBE5200E296DA /* SettingsViewModel.swift */,
+				646D92A52EAFC39B00E296DA /* SettingsManager.swift */,
+				646D92A72EAFC3C300E296DA /* SettingsView.swift */,
+				646D92932EAFBFB600E296DA /* ScreenLightModels.swift */,
+				646D929F2EAFC1F100E296DA /* AudioAnalyzer.swift */,
+				646D92A12EAFC1FD00E296DA /* MusicSyncViewModel.swift */,
+				646D92A32EAFC20800E296DA /* MusicSyncView.swift */,
+				646D92A92EAFC6D600E296DA /* HapticManager.swift */,
+				646D92AB2EAFC89700E296DA /* RootView.swift */,
+				646D92AD2EAFC8AE00E296DA /* Onboarding.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		646D92572EAFB93700E296DA /* PulseFlash */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 646D926B2EAFB93800E296DA /* Build configuration list for PBXNativeTarget "PulseFlash" */;
+			buildPhases = (
+				646D92542EAFB93700E296DA /* Sources */,
+				646D92552EAFB93700E296DA /* Frameworks */,
+				646D92562EAFB93700E296DA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PulseFlash;
+			packageProductDependencies = (
+			);
+			productName = PulseFlash;
+			productReference = 646D92582EAFB93700E296DA /* PulseFlash.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		646D92502EAFB93700E296DA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					646D92572EAFB93700E296DA = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 646D92532EAFB93700E296DA /* Build configuration list for PBXProject "PulseFlash" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 646D924F2EAFB93700E296DA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 646D92592EAFB93700E296DA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				646D92572EAFB93700E296DA /* PulseFlash */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		646D92562EAFB93700E296DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				646D927D2EAFB94200E296DA /* Assets.xcassets in Resources */,
+				646D927F2EAFB94200E296DA /* LaunchScreen.storyboard in Resources */,
+				646D92802EAFB94200E296DA /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		646D92542EAFB93700E296DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				646D92882EAFBD5100E296DA /* FlashlightView.swift in Sources */,
+				646D928A2EAFBD5F00E296DA /* MainView.swift in Sources */,
+				646D927A2EAFB94200E296DA /* AppDelegate.swift in Sources */,
+				646D92A22EAFC1FD00E296DA /* MusicSyncViewModel.swift in Sources */,
+				646D92962EAFBFD500E296DA /* AtmosphereView.swift in Sources */,
+				646D92A02EAFC1F100E296DA /* AudioAnalyzer.swift in Sources */,
+				646D928C2EAFBDFC00E296DA /* FlashlightManager.swift in Sources */,
+				646D92A42EAFC20800E296DA /* MusicSyncView.swift in Sources */,
+				646D92AC2EAFC89700E296DA /* RootView.swift in Sources */,
+				646D927B2EAFB94200E296DA /* SceneDelegate.swift in Sources */,
+				646D929E2EAFC09E00E296DA /* ModesView.swift in Sources */,
+				646D928E2EAFBE1F00E296DA /* ModesViewModel.swift in Sources */,
+				646D92982EAFBFE000E296DA /* ScreenLightView.swift in Sources */,
+				646D929A2EAFC08400E296DA /* MorseCodeViewModel.swift in Sources */,
+				646D927C2EAFB94200E296DA /* ViewController.swift in Sources */,
+				646D929C2EAFC08F00E296DA /* MorseCodeView.swift in Sources */,
+				646D92842EAFBD2200E296DA /* ColorExtension.swift in Sources */,
+				646D92922EAFBE5200E296DA /* SettingsViewModel.swift in Sources */,
+				646D92AA2EAFC6D600E296DA /* HapticManager.swift in Sources */,
+				646D92A62EAFC39B00E296DA /* SettingsManager.swift in Sources */,
+				646D92862EAFBD3600E296DA /* FlashlightViewModel.swift in Sources */,
+				646D92942EAFBFB600E296DA /* ScreenLightModels.swift in Sources */,
+				646D92AE2EAFC8AE00E296DA /* Onboarding.swift in Sources */,
+				646D92902EAFBE2C00E296DA /* ScreenLightViewModel.swift in Sources */,
+				646D92A82EAFC3C300E296DA /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		646D92742EAFB94200E296DA /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				646D92732EAFB94200E296DA /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		646D92762EAFB94200E296DA /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				646D92752EAFB94200E296DA /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		646D926C2EAFB93800E296DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseFlash/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FlashChack Torch";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera flash to function as a flashlight.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app uses the microphone to detect sound and sync the flashlight to the beat";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.FlashChackTorch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		646D926D2EAFB93800E296DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseFlash/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FlashChack Torch";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera flash to function as a flashlight.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app uses the microphone to detect sound and sync the flashlight to the beat";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.FlashChackTorch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		646D926E2EAFB93800E296DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W2Y3YV88F9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		646D926F2EAFB93800E296DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W2Y3YV88F9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		646D92532EAFB93700E296DA /* Build configuration list for PBXProject "PulseFlash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				646D926E2EAFB93800E296DA /* Debug */,
+				646D926F2EAFB93800E296DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		646D926B2EAFB93800E296DA /* Build configuration list for PBXNativeTarget "PulseFlash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				646D926C2EAFB93800E296DA /* Debug */,
+				646D926D2EAFB93800E296DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 646D92502EAFB93700E296DA /* Project object */;
+}
